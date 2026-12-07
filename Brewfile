@@ -1,6 +1,7 @@
 cask_args appdir: '/Applications'
 
 tap 'homebrew/bundle'
+tap 'openfga/tap'
 
 brew 'ack'
 brew 'asdf'
@@ -19,6 +20,7 @@ brew 'bat'
 brew 'eza'
 brew 'fd'
 brew 'fzf'
+brew 'openfga/tap/fga' # OpenFGA CLI; core 'openfga' is the server
 brew 'ripgrep'
 brew 'rustup' # Rust toolchains; keg-only, see rust/path.zsh
 brew 'starship'

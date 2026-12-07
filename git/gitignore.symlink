@@ -13,3 +13,7 @@ node_modules/
 .direnv/
 .terraform/
 .terraform.lock.hcl
+
+**/.claude/settings.local.json
+
+**/.claude/.cc-writes/
