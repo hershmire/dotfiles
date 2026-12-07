@@ -1,7 +1,6 @@
 cask_args appdir: '/Applications'
 
 tap 'homebrew/bundle'
-tap 'puma/puma'
 
 brew 'ack'
 brew 'asdf'
@@ -21,6 +20,7 @@ brew 'eza'
 brew 'fd'
 brew 'fzf'
 brew 'ripgrep'
+brew 'rustup' # Rust toolchains; keg-only, see rust/path.zsh
 brew 'starship'
 brew 'terraform'
 brew 'wget'
