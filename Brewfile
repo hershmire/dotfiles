@@ -2,6 +2,7 @@ cask_args appdir: '/Applications'
 
 tap 'homebrew/bundle'
 tap 'puma/puma'
+tap 'openfga/tap'
 
 brew 'ack'
 brew 'asdf'
@@ -20,6 +21,7 @@ brew 'bat'
 brew 'eza'
 brew 'fd'
 brew 'fzf'
+brew 'openfga/tap/fga' # OpenFGA CLI; core 'openfga' is the server
 brew 'ripgrep'
 brew 'starship'
 brew 'terraform'
