@@ -21,6 +21,7 @@ brew 'eza'
 brew 'fd'
 brew 'fzf'
 brew 'ripgrep'
+brew 'rustup' # Rust toolchains; keg-only, see rust/path.zsh
 brew 'starship'
 brew 'terraform'
 brew 'wget'
