@@ -98,6 +98,7 @@ disabled = true
 
 ### Version Management
 - [asdf](https://asdf-vm.com) manages Node.js, Ruby, Java, and Yarn versions
+- [uv](https://docs.astral.sh/uv/) manages Python versions, virtual environments and tools (`uvx` runs Python CLIs without installing them)
 
 ### Editors
 - Windsurf and Antigravity PATH support in `editors/`

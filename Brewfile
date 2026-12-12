@@ -25,6 +25,7 @@ brew 'ripgrep'
 brew 'rustup' # Rust toolchains; keg-only, see rust/path.zsh
 brew 'starship'
 brew 'terraform'
+brew 'uv' # Python versions, venvs and tools (uv / uvx)
 brew 'wget'
 brew 'zoxide'
 
